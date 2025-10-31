@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "55394094107",
+    "project_id": "zerotrace-8787",
+    "storage_bucket": "zerotrace-8787.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55394094107:android:da6827e94bcaad521c7cbe",
+        "android_client_info": {
+          "package_name": "com.example.zerotrace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "55394094107-nnlhc0bgr44606cld5d7lppadanvl8qq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.zerotrace",
+            "certificate_hash": "eef77e721d6f31bc66d58b4b869aaaa91f403056"
+          }
+        },
+        {
+          "client_id": "55394094107-6b3oplr2nn6snmd759vmrjqd52u39ljk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJvRIhqa7XX9dNu7NaQ5WzGPY7lKE4-EI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "55394094107-205lcmlj6fgqjigh3lkec7u53b4rrg07.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "55394094107-oelnh5g93f4ot6qho6hu7c8bp99hbtpc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.zerotrace"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

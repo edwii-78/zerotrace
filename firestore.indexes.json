@@ -1,0 +1,12 @@
+{
+    "indexes": [
+      {
+        "collectionGroup": "messages",
+        "queryScope": "COLLECTION_GROUP",
+        "fields": [
+          { "fieldPath": "expiryTime", "order": "ASCENDING" }
+        ]
+      }
+    ]
+  }
+  

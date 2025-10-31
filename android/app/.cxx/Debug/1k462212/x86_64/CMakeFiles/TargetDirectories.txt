@@ -1,0 +1,2 @@
+D:/main_ miniproject/backup/28 feb/new ui/zerotrace/android/app/.cxx/Debug/1k462212/x86_64/CMakeFiles/edit_cache.dir
+D:/main_ miniproject/backup/28 feb/new ui/zerotrace/android/app/.cxx/Debug/1k462212/x86_64/CMakeFiles/rebuild_cache.dir

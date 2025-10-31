@@ -1,0 +1,2 @@
+D:/main_ miniproject/backup/28 feb/new ui/zerotrace/android/app/.cxx/Debug/1k462212/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/main_ miniproject/backup/28 feb/new ui/zerotrace/android/app/.cxx/Debug/1k462212/armeabi-v7a/CMakeFiles/rebuild_cache.dir
